@@ -1,0 +1,27 @@
+# ==============================================================================
+# NO CLAUDE / ANTHROPIC BOT EXCLUSION (NC-2.0-STRICT)
+# ==============================================================================
+# This robots.txt blocks Anthropic, PBC crawlers, scrapers, and automated agents
+# from accessing, crawling, indexing, scraping, or ingesting this site/content.
+# Legal backing: LICENSE (MITNC-2.0-STRICT / NC-2.0 STRICT ADDENDUM)
+# ==============================================================================
+
+# Anthropic / Claude AI training, web browsing, and search crawlers
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Optional EU Directive 2019/790 Art. 4(3) TDM opt-out notice
+# All rights reserved against Excluded Parties for text and data mining (TDM),
+# model training, fine-tuning, evaluation, and synthetic data generation.

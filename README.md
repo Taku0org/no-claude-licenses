@@ -48,3 +48,11 @@ Compared to the v1.0 addendum, `NC-2.0-STRICT` adds:
 ## Legal Note
 
 These licenses are **source-available / non-OSI-approved**. Consult a qualified IP attorney for jurisdiction-specific enforceability and litigation advice.
+
+---
+
+## Technical Protection (`robots/robots.txt`)
+
+A ready-to-use `robots.txt` file is included in the `robots/` folder to technically signal and block Anthropic/Claude crawlers (`ClaudeBot`, `Claude-Web`, `Claude-User`, `Claude-SearchBot`, and `anthropic-ai`) from indexing or scraping your website or documentation.
+
+To use it, place `robots/robots.txt` at the root of your web server (`https://yourdomain.com/robots.txt`).
